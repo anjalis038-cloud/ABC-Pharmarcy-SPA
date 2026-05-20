@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "6ce8189b-d5da-49a9-b709-df1ee8ec9341",
+    "Name": "Test Medicine 1",
+    "Notes": "",
+    "ExpiryDate": "2026-06-06T00:00:00",
+    "Quantity": 20,
+    "Price": 10,
+    "Brand": "Brand ABC"
+  },
+  {
+    "Id": "b43469e2-e561-4711-b7ec-11d1cb7926ba",
+    "Name": "Test Medicine 2",
+    "Notes": "",
+    "ExpiryDate": "2026-12-31T00:00:00",
+    "Quantity": 5,
+    "Price": 10,
+    "Brand": "Brand ABC1"
+  },
+  {
+    "Id": "40ebb1a1-98af-42e0-a7f6-136fe19285ee",
+    "Name": "Test Medicine 3",
+    "Notes": "",
+    "ExpiryDate": "2027-09-15T00:00:00",
+    "Quantity": 20,
+    "Price": 10,
+    "Brand": "Brand ABC"
+  }
+]
